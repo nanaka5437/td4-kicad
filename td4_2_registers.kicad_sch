@@ -3828,7 +3828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0002c71c-fda3-466a-aa4e-90d9cc30f2c9")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 121.92 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3921,7 +3921,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -3938,7 +3938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01fd05b2-70c3-4607-9c3f-1084c6053bf1")
-		(property "Reference" "D5"
+		(property "Reference" "D8"
 			(at 152.4 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4053,7 +4053,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D5")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -4070,7 +4070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03c529b0-779c-4062-b690-e94443ff8893")
-		(property "Reference" "D14"
+		(property "Reference" "D6"
 			(at 41.91 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4185,7 +4185,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D14")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -4202,7 +4202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0989195f-693b-43cd-89bf-4616e4168239")
-		(property "Reference" "D22"
+		(property "Reference" "D19"
 			(at 204.47 265.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4317,7 +4317,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D22")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -4334,7 +4334,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a4b1b3d-13da-4b88-bda9-189a682b9840")
-		(property "Reference" "R32"
+		(property "Reference" "R24"
 			(at 182.88 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,7 +4396,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R32")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -4413,7 +4413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1019197f-3754-4148-bdf0-bb732772b8ba")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR052"
 			(at 237.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4472,7 +4472,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR034")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -4489,7 +4489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "121e79cb-8ec6-4249-afa1-0bc989736e28")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR027"
 			(at 110.49 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4548,7 +4548,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR017")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4565,7 +4565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1477ad10-86a2-47b1-a1e9-650f5efed2c0")
-		(property "Reference" "R20"
+		(property "Reference" "R15"
 			(at 46.99 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4627,7 +4627,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R20")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -4644,7 +4644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16d3e76e-7384-4852-8109-e96b462cf240")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR038"
 			(at 129.54 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -4703,7 +4703,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR045")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -4720,7 +4720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16f59732-884d-4ba0-87bc-79be84090825")
-		(property "Reference" "D16"
+		(property "Reference" "D14"
 			(at 177.8 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4835,7 +4835,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D16")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -4852,7 +4852,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a098650-6f9c-4c83-92b3-40a3f9e42501")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR047"
 			(at 212.09 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4911,7 +4911,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR024")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -4928,7 +4928,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1abfb128-553d-4dd4-b848-387ca2d2bf66")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR031"
 			(at 110.49 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4987,7 +4987,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR035")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -5004,7 +5004,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e6cfc85-1865-4c2f-b301-d907729063e1")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR021"
 			(at 49.53 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -5063,7 +5063,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR039")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5080,7 +5080,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e78d8f8-4d89-4bf9-8aa0-3a75406c4b98")
-		(property "Reference" "D9"
+		(property "Reference" "D5"
 			(at 41.91 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5195,7 +5195,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D9")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -5212,7 +5212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f6a5272-f4d3-45ff-8c0b-63ba6e6da467")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR028"
 			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5271,7 +5271,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR019")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -5288,7 +5288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "205a68f4-bf18-4524-af6e-23f2d35191fa")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR026"
 			(at 86.36 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -5347,7 +5347,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR047")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -5364,7 +5364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b20b89c-51c2-4b2c-a847-ad18b9af18d6")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR046"
 			(at 185.42 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -5423,7 +5423,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR050")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -5572,7 +5572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e4f6584-7f0b-4272-91a8-ab007f0780d0")
-		(property "Reference" "R34"
+		(property "Reference" "R32"
 			(at 234.95 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5634,7 +5634,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R34")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -5651,7 +5651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e8728cc-dd97-4420-8f87-d3be552b679a")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR035"
 			(at 129.54 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5710,7 +5710,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR018")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -5727,7 +5727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35c10332-9148-40b2-963d-d4266437bbcb")
-		(property "Reference" "D19"
+		(property "Reference" "D7"
 			(at 41.91 240.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5842,7 +5842,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D19")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -5859,7 +5859,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b72229c-c85e-4f39-ba1e-3c1b7a2afa72")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR039"
 			(at 160.02 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5918,7 +5918,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR022")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -5935,7 +5935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fd9f634-a7fb-4855-98d6-edbd1b2a3473")
-		(property "Reference" "R23"
+		(property "Reference" "R27"
 			(at 209.55 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5997,7 +5997,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R23")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -6014,7 +6014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "468bbbc2-78f1-432b-963a-f3f211d6ca2b")
-		(property "Reference" "R50"
+		(property "Reference" "R18"
 			(at 46.99 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6076,7 +6076,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R50")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -6093,7 +6093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "494fc653-fbe8-4bdf-b66c-7629c7a74391")
-		(property "Reference" "R52"
+		(property "Reference" "R26"
 			(at 182.88 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6155,7 +6155,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R52")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -6172,7 +6172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a54f222-852a-4fd9-ae0d-122f3b8841c8")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR030"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6231,7 +6231,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR028")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -6248,7 +6248,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52c9fc75-a9b7-4326-860a-fab798146bba")
-		(property "Reference" "R41"
+		(property "Reference" "R21"
 			(at 157.48 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6310,7 +6310,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R41")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -6327,7 +6327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c5c3c62-022e-4225-bbff-a9b093eb59a8")
-		(property "Reference" "R22"
+		(property "Reference" "R23"
 			(at 182.88 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6389,7 +6389,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R22")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -6406,7 +6406,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60918231-85b7-4e78-918d-42df1d742e9b")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR041"
 			(at 160.02 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -6465,7 +6465,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR040")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -6614,7 +6614,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63f2e979-1990-4a47-a12d-4bcf4d8b1e71")
-		(property "Reference" "D12"
+		(property "Reference" "D17"
 			(at 204.47 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6729,7 +6729,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D12")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -6746,7 +6746,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66217302-3525-4afd-ac59-c9f8f751ffc0")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR051"
 			(at 237.49 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6805,7 +6805,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR025")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -6822,7 +6822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "697f03bd-6b60-4a21-b05d-6fca224c1e9c")
-		(property "Reference" "R31"
+		(property "Reference" "R20"
 			(at 157.48 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6884,7 +6884,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R31")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -6901,7 +6901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6be9911d-05ee-4ab2-a878-aafdb0aa4996")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR044"
 			(at 185.42 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6960,7 +6960,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR032")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -6977,7 +6977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cead24c-4457-4937-a6b7-db337408b73e")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 152.4 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +7092,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -7109,7 +7109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ee47f42-cbd2-4e33-914f-2be45eb0d4a8")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 110.49 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7151,6 +7151,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC161DR"
 			(at 110.49 185.42 0)
 			(hide yes)
@@ -7176,16 +7186,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 185.42 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7245,7 +7245,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "U3")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -7262,7 +7262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76bb7a71-0913-4ecf-9564-fa1d0a087039")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR040"
 			(at 160.02 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7321,7 +7321,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR031")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -7338,7 +7338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a6f41f1-656c-4089-96ff-76eec9fee96f")
-		(property "Reference" "D13"
+		(property "Reference" "D21"
 			(at 229.87 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7453,7 +7453,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D13")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -7470,7 +7470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e3f8b22-c1fd-4bf3-ab2f-52f83db4ce9e")
-		(property "Reference" "R53"
+		(property "Reference" "R30"
 			(at 209.55 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7532,7 +7532,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R53")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -7549,7 +7549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8454445b-c41c-4ddd-92cd-62f0eaaa28bb")
-		(property "Reference" "C12"
+		(property "Reference" "C9"
 			(at 121.92 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7642,7 +7642,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "C12")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -7659,7 +7659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87c9bb47-115c-4b6c-ad2d-a4a42b57c353")
-		(property "Reference" "R43"
+		(property "Reference" "R29"
 			(at 209.55 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7721,7 +7721,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R43")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -7738,7 +7738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "884ddde3-aabd-405f-9b81-89f7e9cb9fb9")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR022"
 			(at 49.53 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -7797,7 +7797,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR048")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7814,7 +7814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89c817a1-a84e-405d-93fa-9844688396d8")
-		(property "Reference" "R54"
+		(property "Reference" "R34"
 			(at 234.95 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7876,7 +7876,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R54")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -7893,7 +7893,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f195b1a-54c0-4b01-9ea3-b80979bee498")
-		(property "Reference" "R42"
+		(property "Reference" "R25"
 			(at 182.88 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7955,7 +7955,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R42")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -7972,7 +7972,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9310bcf4-65a1-47d1-a06b-ae0c6bf0e890")
-		(property "Reference" "D20"
+		(property "Reference" "D11"
 			(at 152.4 265.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8087,7 +8087,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D20")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -8104,7 +8104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "968e4473-8e55-4ecb-b89e-874d78e57da4")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR053"
 			(at 237.49 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8163,7 +8163,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR043")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -8180,7 +8180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "979eeaa0-eb5b-45f0-a220-bf3f13cbbcca")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR043"
 			(at 185.42 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8239,7 +8239,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR023")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -8256,7 +8256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98808f2f-e14b-4f43-83b4-4761e1c94cc6")
-		(property "Reference" "D18"
+		(property "Reference" "D22"
 			(at 229.87 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8371,7 +8371,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D18")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -8388,7 +8388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98b8772b-f2fb-476f-9634-d46f6bade1ab")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR025"
 			(at 86.36 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -8447,7 +8447,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR038")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -8464,7 +8464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99b1a8d4-d7ae-4cc3-89ff-c9df2b33b2f7")
-		(property "Reference" "D7"
+		(property "Reference" "D16"
 			(at 204.47 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8579,7 +8579,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D7")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -8596,7 +8596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bca24ac-96a3-4335-bdfe-b279e1f27215")
-		(property "Reference" "R21"
+		(property "Reference" "R19"
 			(at 157.48 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8658,7 +8658,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R21")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -8675,7 +8675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0f367b9-232d-4627-9b67-cedd38c843d7")
-		(property "Reference" "D8"
+		(property "Reference" "D20"
 			(at 229.87 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8790,7 +8790,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D8")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -8807,7 +8807,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a19a3cb7-09e8-400c-b9a9-cd676facb515")
-		(property "Reference" "D11"
+		(property "Reference" "D13"
 			(at 177.8 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8922,7 +8922,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D11")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -8939,7 +8939,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4563fcd-057d-4a80-be90-0edc0da77af8")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR019"
 			(at 49.53 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8998,7 +8998,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR021")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9015,7 +9015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "acd9d8a1-9ac8-4882-9f49-667e0d930dd1")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR054"
 			(at 237.49 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -9074,7 +9074,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR052")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -9091,7 +9091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae4adcda-7677-4637-9c50-d25d43eb4f94")
-		(property "Reference" "C13"
+		(property "Reference" "C10"
 			(at 121.92 213.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9184,7 +9184,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "C13")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -9201,7 +9201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b093bbf1-68fb-4970-a873-5a4524ed39e5")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR023"
 			(at 86.36 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9260,7 +9260,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR020")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -9277,7 +9277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b61df552-ec8f-4681-b1b5-91cb902f7653")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR034"
 			(at 110.49 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -9336,7 +9336,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR046")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -9353,7 +9353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba199661-94ff-462b-b613-9e511ad2ff15")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR020"
 			(at 49.53 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9412,7 +9412,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR030")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9429,7 +9429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc603c7a-c5e2-43a6-ba7b-a7f0bfc5680a")
-		(property "Reference" "R44"
+		(property "Reference" "R33"
 			(at 234.95 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9491,7 +9491,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R44")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -9508,7 +9508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bea912c1-5804-41ab-8555-78f5db43ddf0")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR050"
 			(at 212.09 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -9567,7 +9567,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR051")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -9584,7 +9584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c341d508-6496-4dd6-9409-399d1ee219e5")
-		(property "Reference" "R33"
+		(property "Reference" "R28"
 			(at 209.55 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9646,7 +9646,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R33")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -9663,7 +9663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5779d1e-d27a-48e4-801b-d57e8a7a9c00")
-		(property "Reference" "R40"
+		(property "Reference" "R17"
 			(at 46.99 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9725,7 +9725,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R40")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -9742,7 +9742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6058eef-dca9-42ce-b64b-ba472c927ec2")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR036"
 			(at 129.54 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9801,7 +9801,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR027")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -9818,7 +9818,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7e3ea40-3a83-4ec1-a96e-13316287704a")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR037"
 			(at 129.54 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9877,7 +9877,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR036")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -9894,7 +9894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca64207e-2fa5-40a6-a2d2-00fada1a4586")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR033"
 			(at 110.49 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -9953,7 +9953,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR044")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -9970,7 +9970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb13822e-f11a-4af9-94cd-ac17b28c2552")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR032"
 			(at 110.49 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10029,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR037")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -10046,7 +10046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc2118b4-5090-4080-9b64-642ce31e5a09")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 110.49 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10088,6 +10088,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC161DR"
 			(at 110.49 124.46 0)
 			(hide yes)
@@ -10113,16 +10123,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 124.46 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10182,7 +10182,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -10199,7 +10199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d161346d-c467-4d3f-8dfd-a13735a6dcf4")
-		(property "Reference" "C11"
+		(property "Reference" "C8"
 			(at 121.92 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10292,7 +10292,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "C11")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -10309,7 +10309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6ce47b3-1ef9-4c00-bca2-80a08109d69d")
-		(property "Reference" "R24"
+		(property "Reference" "R31"
 			(at 234.95 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10371,7 +10371,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R24")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -10388,7 +10388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7ef1195-1ca0-48a8-8691-82243c34ba01")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR049"
 			(at 212.09 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10447,7 +10447,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR042")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -10464,7 +10464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd1b0330-8f06-47f3-bd80-8372b433234e")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR029"
 			(at 110.49 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -10523,7 +10523,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR026")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -10540,7 +10540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de5ce01d-754a-4a0c-8332-c7fa71c42fcc")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR042"
 			(at 160.02 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -10599,7 +10599,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR049")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -10616,7 +10616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e43ae1cc-ae65-4e69-9d1a-7001acbfb50d")
-		(property "Reference" "D6"
+		(property "Reference" "D12"
 			(at 177.8 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10731,7 +10731,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D6")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -10748,7 +10748,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e592a8a5-102d-4bba-bd10-2bd68cb05596")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 110.49 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10790,6 +10790,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC161DR"
 			(at 110.49 247.65 0)
 			(hide yes)
@@ -10815,16 +10825,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 247.65 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10884,7 +10884,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "U4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -10901,7 +10901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed614636-59df-4c00-9389-7556a6c6e63a")
-		(property "Reference" "D17"
+		(property "Reference" "D18"
 			(at 204.47 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11016,7 +11016,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D17")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -11033,7 +11033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef4bc438-3120-4be6-9d25-0fa9c7417c1e")
-		(property "Reference" "R51"
+		(property "Reference" "R22"
 			(at 157.48 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11095,7 +11095,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R51")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -11112,7 +11112,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef5435d3-8743-4f50-919b-406275ec8c80")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 110.49 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11154,6 +11154,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC161DR"
 			(at 110.49 62.23 0)
 			(hide yes)
@@ -11179,16 +11189,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 62.23 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11248,7 +11248,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -11265,7 +11265,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f772b0f1-df27-46e1-a401-2b39615046a3")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR024"
 			(at 86.36 127 0)
 			(hide yes)
 			(show_name no)
@@ -11324,7 +11324,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR029")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -11341,7 +11341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9410790-fea4-4fc9-a1f8-ae2f027f66e6")
-		(property "Reference" "D21"
+		(property "Reference" "D15"
 			(at 177.8 265.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11456,7 +11456,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D21")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -11473,7 +11473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f96c4c25-6110-406b-81de-079b3ee11e31")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR048"
 			(at 212.09 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11532,7 +11532,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR033")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -11549,7 +11549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f972cdb9-39f0-4ee9-a809-e74a7dc31e0b")
-		(property "Reference" "R30"
+		(property "Reference" "R16"
 			(at 46.99 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11611,7 +11611,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "R30")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11628,7 +11628,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9e375a1-f7e1-45ee-9304-be355683017b")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR045"
 			(at 185.42 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -11687,7 +11687,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "#PWR041")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -11704,7 +11704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fce51a0e-509c-4a7f-bddf-06df7411f72f")
-		(property "Reference" "D15"
+		(property "Reference" "D10"
 			(at 152.4 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11819,7 +11819,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/0f06b229-f191-4dec-8117-0d69aab0a87c"
-					(reference "D15")
+					(reference "D10")
 					(unit 1)
 				)
 			)

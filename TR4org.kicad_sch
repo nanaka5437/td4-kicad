@@ -240,44 +240,6 @@
 			)
 		)
 	)
-	(sheet
-		(at 25 183)
-		(size 165 20)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d1fc4d5a-2212-4ef8-9591-db0fad61d0b8")
-		(property "Sheetname" "ROM - 16 x 8 diode matrix, jumper programmed"
-			(at 25 182 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.6 1.6)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "td4_5_rom.kicad_sch"
-			(at 25 205 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")

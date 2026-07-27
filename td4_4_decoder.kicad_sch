@@ -4504,7 +4504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "018bf8de-8168-46ef-b1ff-18355b26eb93")
-		(property "Reference" "C31"
+		(property "Reference" "C15"
 			(at 295.91 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4597,7 +4597,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "C31")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4614,7 +4614,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01da8aae-d734-47fb-95fb-5f98fc303a30")
-		(property "Reference" "U9"
+		(property "Reference" "U12"
 			(at 141.732 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4656,6 +4656,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 142.24 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 142.24 162.56 0)
 			(hide yes)
@@ -4681,16 +4691,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 142.24 162.56 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 142.24 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4744,7 +4744,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "U9")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -4761,7 +4761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d2256a5-09aa-4d27-918a-f85368d3d0ad")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR081"
 			(at 284.48 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -4820,7 +4820,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR087")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -4878,6 +4878,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 170.18 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC32DR"
 			(at 170.18 69.85 0)
 			(hide yes)
@@ -4903,16 +4913,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 170.18 69.85 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5027,6 +5027,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 330.2 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 330.2 222.25 0)
 			(hide yes)
@@ -5052,16 +5062,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 330.2 222.25 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 330.2 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5132,7 +5132,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a4481aa-fe0e-4cf9-93df-103a825ca20c")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR088"
 			(at 374.65 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -5191,7 +5191,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR093")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -5208,7 +5208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30132da4-4730-42c4-958b-e506965d3170")
-		(property "Reference" "U9"
+		(property "Reference" "U12"
 			(at 281.94 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5252,6 +5252,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 284.48 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 284.48 222.25 0)
 			(hide yes)
@@ -5277,16 +5287,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 284.48 222.25 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 284.48 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5340,7 +5340,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "U9")
+					(reference "U12")
 					(unit 5)
 				)
 			)
@@ -5357,7 +5357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30bab5f7-facb-4e37-9b12-70d5d6417a32")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR080"
 			(at 281.94 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5416,7 +5416,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR084")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -5475,6 +5475,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC32DR"
 			(at 110.49 250.19 0)
 			(hide yes)
@@ -5500,16 +5510,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 250.19 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5580,7 +5580,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3db94615-c5d2-4f5d-8738-28f55815ff2c")
-		(property "Reference" "R70"
+		(property "Reference" "R40"
 			(at 142.24 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5642,7 +5642,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "R70")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -5701,6 +5701,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 170.18 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 170.18 129.54 0)
 			(hide yes)
@@ -5726,16 +5736,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 170.18 129.54 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5938,7 +5938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41c658d0-106c-41d5-8886-062d7966aa14")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR091"
 			(at 393.7 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -5997,7 +5997,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR094")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -6014,7 +6014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fdd14bf-c1d5-4aee-997f-dae2f06acbfc")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR078"
 			(at 144.78 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -6073,7 +6073,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR082")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -6090,7 +6090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "579d7236-870c-44e9-94e9-6e70fbe07863")
-		(property "Reference" "U9"
+		(property "Reference" "U12"
 			(at 340.106 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6132,6 +6132,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 340.36 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 340.36 95.25 0)
 			(hide yes)
@@ -6157,16 +6167,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 340.36 95.25 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 340.36 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6220,7 +6220,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "U9")
+					(reference "U12")
 					(unit 3)
 				)
 			)
@@ -6237,7 +6237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64c07fde-5b18-4253-9a3b-65ba49a65505")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR086"
 			(at 330.2 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -6296,7 +6296,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR092")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -6313,7 +6313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69aa61cb-810c-4058-b1e0-74472fec2c36")
-		(property "Reference" "C33"
+		(property "Reference" "C18"
 			(at 386.08 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6406,7 +6406,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "C33")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -6423,7 +6423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fe1d05d-4929-4947-95f6-3c4f1037052d")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR089"
 			(at 374.65 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -6482,7 +6482,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR095")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -6541,6 +6541,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 170.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 170.18 165.1 0)
 			(hide yes)
@@ -6566,16 +6576,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 170.18 165.1 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6646,7 +6646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "748cb867-9f1c-41de-8ff0-1fb0474a6dbd")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR082"
 			(at 284.48 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -6705,7 +6705,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR089")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -6722,7 +6722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7983f5cf-55e7-4a4d-90c0-c6dc3bab43ae")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR084"
 			(at 322.58 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6781,7 +6781,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR086")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -6875,7 +6875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84c85b88-e13f-4b0f-9dae-173549e49bf0")
-		(property "Reference" "R73"
+		(property "Reference" "R43"
 			(at 279.4 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6937,7 +6937,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "R73")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -7086,7 +7086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "862f7d60-020b-4ae9-8481-343e3cc5939a")
-		(property "Reference" "C30"
+		(property "Reference" "C17"
 			(at 355.6 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,7 +7181,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "C30")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -7240,6 +7240,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 110.49 165.1 0)
 			(hide yes)
@@ -7265,16 +7275,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 165.1 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7345,7 +7345,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b2b6f07-3e16-4d6c-a9e3-ce570888177b")
-		(property "Reference" "C32"
+		(property "Reference" "C16"
 			(at 341.63 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7438,7 +7438,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "C32")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -7497,6 +7497,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC32DR"
 			(at 110.49 195.58 0)
 			(hide yes)
@@ -7522,16 +7532,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 195.58 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7602,7 +7602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "931582b0-3694-4c5d-b469-7edfe006c91f")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR087"
 			(at 349.25 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -7661,7 +7661,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR091")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -7678,7 +7678,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "988d5c1a-eb36-46fc-ad82-de884f26280e")
-		(property "Reference" "R74"
+		(property "Reference" "R44"
 			(at 311.15 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7740,7 +7740,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "R74")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -7757,7 +7757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98e73a11-5e54-4fa2-8b3a-f09582e7afbd")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR079"
 			(at 224.79 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -7816,7 +7816,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR083")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -7875,6 +7875,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 170.18 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC32DR"
 			(at 170.18 100.33 0)
 			(hide yes)
@@ -7900,16 +7910,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 170.18 100.33 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7980,7 +7980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f64d5b6-d14e-461c-ae5b-068acd5068e1")
-		(property "Reference" "R72"
+		(property "Reference" "R42"
 			(at 279.4 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8042,7 +8042,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "R72")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -8103,6 +8103,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 374.65 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC32DR"
 			(at 374.65 222.25 0)
 			(hide yes)
@@ -8128,16 +8138,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 374.65 222.25 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 374.65 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8208,7 +8208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4e699b9-d894-4a0e-bec2-ffaab0ac93d5")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR090"
 			(at 389.89 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8267,7 +8267,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR085")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -8284,7 +8284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9dc6741-e985-4c0d-ad2f-503acc16935b")
-		(property "Reference" "U9"
+		(property "Reference" "U12"
 			(at 350.774 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8326,6 +8326,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 350.52 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 350.52 175.26 0)
 			(hide yes)
@@ -8351,16 +8361,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 350.52 175.26 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 350.52 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8414,7 +8414,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "U9")
+					(reference "U12")
 					(unit 2)
 				)
 			)
@@ -8431,7 +8431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db4e9a7c-7f70-4e28-bc5f-2f28dac2dbd1")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR083"
 			(at 303.53 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -8490,7 +8490,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR088")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -8507,7 +8507,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbfe2ab8-772d-4b06-b9f2-c34586b18f3d")
-		(property "Reference" "R75"
+		(property "Reference" "R45"
 			(at 375.92 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8567,7 +8567,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "R75")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -8584,7 +8584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6f6d425-d5d7-4bf7-bfa0-649197d390c8")
-		(property "Reference" "U9"
+		(property "Reference" "U12"
 			(at 299.466 97.282 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8625,6 +8625,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 299.72 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 299.72 97.79 0)
 			(hide yes)
@@ -8650,16 +8660,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 299.72 97.79 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 299.72 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8713,7 +8713,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "U9")
+					(reference "U12")
 					(unit 4)
 				)
 			)
@@ -8730,7 +8730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f27aa85a-83b7-4748-ac21-e2e289592fc7")
-		(property "Reference" "R71"
+		(property "Reference" "R41"
 			(at 222.25 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8792,7 +8792,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "R71")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -8850,6 +8850,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 110.49 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SN74HC00DR"
 			(at 110.49 97.79 0)
 			(hide yes)
@@ -8875,16 +8885,6 @@
 		(property "Manufacturer" "Texas Instruments"
 			(at 110.49 97.79 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 110.49 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9032,7 +9032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc0863d9-7731-459c-8291-0aa36574cad0")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR085"
 			(at 330.2 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -9091,7 +9091,7 @@
 		(instances
 			(project "TR4org"
 				(path "/11be936e-2c64-4834-8d5d-58977fffbabc/4188f247-7885-4107-85a4-42ddeda576ca"
-					(reference "#PWR090")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
