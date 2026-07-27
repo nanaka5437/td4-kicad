@@ -19,10 +19,9 @@ CON, CONG, PWRL = "Connector.kicad_sym", "Connector_Generic.kicad_sym", "power.k
 HC161 = load_sym("TD4:74HC161", S74, "74LS161", "74HC161")
 HC153 = load_sym("TD4:74HC153", S74, "74LS153", "74HC153")
 HC283 = load_sym("TD4:74HC283", S74, "74LS283", "74HC283")
-HC540 = load_sym("TD4:74HC540", S74, "74LS540", "74HC540")
 HC138 = load_sym("TD4:74HC138", S74, "74HC138")
 HC00  = load_sym("TD4:74HC00",  S74, "74LS00",  "74HC00")
-HC10  = load_sym("TD4:74HC10",  S74, "74LS10",  "74HC10")
+HC04  = load_sym("TD4:74HC04",  S74, "74LS04",  "74HC04")
 HC32  = load_sym("TD4:74HC32",  S74, "74LS32",  "74HC32")
 HC74  = load_sym("TD4:74HC74",  S74, "74LS74",  "74HC74")
 HC14  = load_sym("TD4:74HC14",  S74, "74HC14")
@@ -497,14 +496,14 @@ def sheet_dec(um):
               "Instruction decoder, selector code and buzzer", um["dec"])
     pg.text(20, 22, "LOAD DECODER            opcode = D7(c3) D6(c2) D5(c1) D4(c0)", 2.4)
 
-    g10a = pg.place("U10", HC10, 95, 62, unit=1, value="74HC10", footprint=FP["dip14"])
-    pg.stub(g10a, 13, -22, 0, "D6", True, "input")
+    g10a = pg.place("U10", HC00, 95, 62, unit=1, value="74HC00", footprint=FP["dip14"])
     x1, y1 = g10a.pin(1); x2, y2 = g10a.pin(2)
     pg.wire(x1, y1, x1 - 12, y1); pg.wire(x2, y2, x2 - 12, y2)
     pg.wire(x1 - 12, y1, x1 - 12, y2)
-    pg.wire(x1 - 12, y1, x1 - 12, y1 - 7); pg.v5(x1 - 12, y1 - 7)
-    pg.stub(g10a, 12, 18, 0, "nD6")
-    pg.text(70, 45, "U10A :  nD6 = /D6", 1.7)
+    pg.wire(x1 - 12, y2, x1 - 24, y2)
+    pg.glabel(x1 - 24, y2, "D6", 180, "input")
+    pg.stub(g10a, 3, 18, 0, "nD6")
+    pg.text(66, 42, "U10A :  nD6 = /D6   (both inputs tied)", 1.7)
 
     g32d = pg.place("U11", HC32, 210, 55, unit=4, value="74HC32", footprint=FP["dip14"])
     pg.stub(g32d, 12, -26, 0, "D6", True, "input")
@@ -518,26 +517,43 @@ def sheet_dec(um):
     pg.stub(g32c, 8, 26, 0, "~{LD_B}", True, "output")
     pg.text(186, 80, "U11C :  /LOAD B = /D6 + D7", 1.7)
 
-    g10b = pg.place("U10", HC10, 210, 140, unit=2, value="74HC10", footprint=FP["dip14"], hide_value=True)
-    x, y = g10b.pin(3); pg.wire(x, y, x - 16, y); pg.wire(x - 16, y, x - 16, y - 7)
-    pg.v5(x - 16, y - 7)
-    pg.stub(g10b, 4, -26, 0, "nD6")
-    pg.stub(g10b, 5, -26, 0, "D7", True, "input")
+    g10b = pg.place("U10", HC00, 210, 140, unit=2, value="74HC00", footprint=FP["dip14"], hide_value=True)
+    pg.stub(g10b, 4, -26, 0, "D7", True, "input")
+    pg.stub(g10b, 5, -26, 0, "nD6")
     pg.stub(g10b, 6, 26, 0, "~{LD_OUT}", True, "output")
     pg.text(186, 122, "U10B :  /LOAD OUT = /(D7 . /D6)", 1.7)
 
-    g32b = pg.place("U11", HC32, 100, 200, unit=2, value="74HC32", footprint=FP["dip14"], hide_value=True)
+    g32b = pg.place("U11", HC32, 100, 110, unit=2, value="74HC32", footprint=FP["dip14"], hide_value=True)
     pg.stub(g32b, 4, -26, 0, "~{CF}", True, "input")
     pg.stub(g32b, 5, -26, 0, "D4", True, "input")
     pg.stub(g32b, 6, 20, 0, "JC")
-    pg.text(70, 183, "U11B :  JC = /C + D4   (JMP always jumps, JNC only when C = 0)", 1.7)
+    pg.text(70, 93, "U11B :  JC = /C + D4   (JMP always jumps, JNC only when C = 0)", 1.7)
 
-    g10c = pg.place("U10", HC10, 210, 200, unit=3, value="74HC10", footprint=FP["dip14"], hide_value=True)
+    # the original used one 3-input NAND here; with 2-input gates it becomes
+    # NAND -> inverter -> NAND
+    g10c = pg.place("U10", HC00, 95, 185, unit=3, value="74HC00",
+                    footprint=FP["dip14"], hide_value=True)
     pg.stub(g10c, 9, -26, 0, "D6", True, "input")
     pg.stub(g10c, 10, -26, 0, "D7", True, "input")
-    pg.stub(g10c, 11, -26, 0, "JC")
-    pg.stub(g10c, 8, 26, 0, "~{LD_PC}", True, "output")
-    pg.text(186, 182, "U10C :  /LOAD PC = /(D7 . D6 . JC)", 1.7)
+    pg.stub(g10c, 8, 16, 0, "nD67")
+    pg.text(71, 169, "U10C :  nD67 = /(D7 . D6)", 1.7)
+
+    g9a = pg.place("U9", HC00, 175, 185, unit=1, value="74HC00",
+                   footprint=FP["dip14"], hide_value=True)
+    a1, b1 = g9a.pin(1), g9a.pin(2)
+    pg.wire(a1[0], a1[1], a1[0] - 12, a1[1]); pg.wire(b1[0], b1[1], b1[0] - 12, b1[1])
+    pg.wire(a1[0] - 12, a1[1], a1[0] - 12, b1[1])
+    pg.wire(a1[0] - 12, b1[1], a1[0] - 20, b1[1])
+    pg.label(a1[0] - 20, b1[1], "nD67", 180)
+    pg.stub(g9a, 3, 16, 0, "D67")
+    pg.text(151, 169, "U9A :  D67 = D7 . D6", 1.7)
+
+    g10d = pg.place("U10", HC00, 255, 185, unit=4, value="74HC00",
+                    footprint=FP["dip14"], hide_value=True)
+    pg.stub(g10d, 12, -22, 0, "D67")
+    pg.stub(g10d, 13, -22, 0, "JC")
+    pg.stub(g10d, 11, 22, 0, "~{LD_PC}", True, "output")
+    pg.text(231, 169, "U10D :  /LOAD PC = /(D7 . D6 . JC)", 1.7)
 
     pg.text(20, 232, "SELECTOR CODE", 2.4)
     g32a = pg.place("U11", HC32, 100, 248, unit=1, value="74HC32", footprint=FP["dip14"], hide_value=True)
@@ -600,20 +616,19 @@ def sheet_dec(um):
     pg.wire(*spk.pin(2), spk.pin(2)[0], 112); pg.gnd(spk.pin(2)[0], 112)
     pg.text(286, 80, "U9D", 1.6); pg.text(330, 80, "U9C", 1.6)
 
-    for k, unit, pins, outp in ((0, 1, (1, 2), 3), (1, 2, (4, 5), 6)):
-        g = pg.place("U9", HC00, 310, 165 + k * 28, unit=unit, value="74HC00",
-                     footprint=FP["dip14"], hide_value=True)
-        a = g.pin(pins[0]); b = g.pin(pins[1])
-        pg.wire(a[0], a[1], a[0] - 12, a[1]); pg.wire(b[0], b[1], b[0] - 12, b[1])
-        pg.wire(a[0] - 12, a[1], a[0] - 12, b[1])
-        pg.wire(a[0] - 12, b[1], a[0] - 20, b[1]); pg.gnd(a[0] - 20, b[1])
-        pg.noconn(*g.pin(outp))
-    pg.text(272, 152, "U9A / U9B unused - inputs tied to GND (as drawn)", 1.7)
+    g = pg.place("U9", HC00, 350, 175, unit=2, value="74HC00",
+                 footprint=FP["dip14"], hide_value=True)
+    a, b = g.pin(4), g.pin(5)
+    pg.wire(a[0], a[1], a[0] - 12, a[1]); pg.wire(b[0], b[1], b[0] - 12, b[1])
+    pg.wire(a[0] - 12, a[1], a[0] - 12, b[1])
+    pg.wire(a[0] - 12, b[1], a[0] - 20, b[1]); pg.gnd(a[0] - 20, b[1])
+    pg.noconn(*g.pin(6))
+    pg.text(305, 160, "U9B unused - inputs tied to GND", 1.7)
 
-    pg.text(212, 226, "IC supply pins and decoupling", 1.7)
-    pwr_unit_dec(pg, "U9", HC00, 280, 235, 5, "74HC00", "C31")
-    pwr_unit_dec(pg, "U10", HC10, 325, 235, 4, "74HC10", "C32")
-    pwr_unit_dec(pg, "U11", HC32, 370, 235, 5, "74HC32", "C33")
+    pg.text(265, 190, "IC supply pins and decoupling", 1.7)
+    pwr_unit_dec(pg, "U9", HC00, 285, 222, 5, "74HC00", "C31")
+    pwr_unit_dec(pg, "U10", HC00, 330, 222, 5, "74HC00", "C32")
+    pwr_unit_dec(pg, "U11", HC32, 375, 222, 5, "74HC32", "C33")
     pg.text(20, 292, "Sheet 4/5", 1.6)
     return pg
 
@@ -685,8 +700,8 @@ def sheet_rom(um):
             pg.stub(u, p, 20, 0, "~{ROW%02X}" % (k * 8 + i))
 
     # ---- pull-ups + inverting buffer ---------------------------------
-    ex = pg.place("J2", HDR15, 370, 240, value="EX CONN (external ROM)", footprint=FP["hdr15"])
-    pg.text(330, 210, "EX CONN", 2.2)
+    ex = pg.place("J2", HDR15, 150, 355, value="EX CONN (external ROM)", footprint=FP["hdr15"])
+    pg.text(112, 326, "EX CONN", 2.2)
     for pin, nm in ((1, "PC0"), (2, "PC1"), (3, "PC2"), (4, "PC3")):
         x, y = ex.pin(pin)
         pg.wire(x, y, x - 20, y)
@@ -698,43 +713,54 @@ def sheet_rom(um):
         pg.label(x - 20, y, "DR%d" % i, 180)
     pg.to_v5(ex, 14, -10, 0)
     pg.to_gnd(ex, 15, -10, 0)
-    pg.text(330, 216, "pin 5 = A4, unused on the 16-word original", 1.7)
+    pg.text(112, 332, "pin 5 = A4, unused on the 16-word original", 1.7)
 
-    pg.text(300, 334, "74HC540   inverting output buffer", 2.2)
-    ub = pg.place("U14", HC540, 455, 320, value="74HC540", footprint=FP["dip20"])
-    ic_pwr_dec(pg, ub, "20", "10", "C42")
-    e1, e2 = ub.pin(1), ub.pin(19)
-    pg.wire(e1[0], e1[1], e1[0] - 12, e1[1])
-    pg.wire(e2[0], e2[1], e2[0] - 12, e2[1])
-    pg.wire(e1[0] - 12, e1[1], e2[0] - 12, e2[1])
-    pg.wire(e2[0] - 12, e2[1], e2[0] - 12, e2[1] + 7)
-    pg.gnd(e2[0] - 12, e2[1] + 7)
-    # bus pull-ups wired straight onto the 74HC540 inputs, fanned out so that
-    # no drop line crosses another input wire
-    pg.text(300, 262, "ROM bus pull-ups (10k x 8)", 1.9)
-    DRLBLX = 312.0                      # every bus label on one line
-    RY, V5Y = 276.0, 268.0              # every pull-up on one line
-    for i, p in enumerate((2, 3, 4, 5, 6, 7, 8, 9)):
-        x, y = ub.pin(p)
-        cx = 430.0 - i * 15.0
+    pg.text(300, 187, "ROM data bus:  pull-ups and inverting buffer "
+                      "(74HC04 x 2, replacing the 74HC540)", 2.2)
+    INVX, INVY0, INVDY = 455.0, 230.0, 12.7
+    DRLBLX, LBLX = 312.0, 574.0
+    RY, V5Y, YTOP = 210.0, 202.0, 342.0
+    invs = []
+    for i in range(8):
+        ref, unit = ("U14", i + 1) if i < 6 else ("U16", i - 5)
+        g = pg.place(ref, HC04, INVX, INVY0 + i * INVDY, unit=unit, value="74HC04",
+                     footprint=FP["dip14"], hide_value=True)
+        invs.append(g)
+        ip = [p for p in g.sym.pins
+              if g.sym.unit_of_pin[p] == unit and g.sym.pins[p][4] == "input"][0]
+        op = [p for p in g.sym.pins
+              if g.sym.unit_of_pin[p] == unit and g.sym.pins[p][4] == "output"][0]
+        x, y = g.pin(ip)
+        # input: ROM bus line, with its pull-up tapped off on the way
         pg.wire(x, y, DRLBLX, y)
         pg.label(DRLBLX, y, "DR%d" % i, 180)
+        cx = 430.0 - i * 15.0
         rp = pg.place("R%d" % (150 + i), R, cx, RY, value="10k", footprint=FP["r"])
         pg.wire(cx, y, *rp.pin(2))
         pg.wire(*rp.pin(1), cx, V5Y); pg.v5(cx, V5Y)
-    # outputs go straight out to the right and turn down once into their own
-    # indicator - the 2.54 mm pin pitch is why the fan-out corner is needed
-    pg.text(492, 300, "ROM DATA indicators  (green)", 1.9)
-    LBLX = 574.0                        # every output label on one line
-    YTOP = 342.0                        # every indicator on one line
-    for i, p in enumerate((18, 17, 16, 15, 14, 13, 12, 11)):
-        x, y = ub.pin(p)
-        lx = 569.0 - i * 13.0
+        # output: true data, with its indicator LED hanging below
+        x, y = g.pin(op)
         pg.wire(x, y, LBLX, y)
         pg.glabel(LBLX, y, "D%d" % i, 0, "output")
+        lx = 569.0 - i * 13.0
         pg.wire(lx, y, lx, YTOP)
         led_pulldown(pg, lx, YTOP, YTOP + 22, "R%d" % (160 + i), "D%d" % (320 + i),
                      "1k", "D%d (green)" % i, hide_val=True)
+    pg.text(300, 195, "ROM bus pull-ups (10k x 8)", 1.9)
+    pg.text(492, 300, "ROM DATA indicators  (green)", 1.9)
+    # the four inverters left over in U16
+    pg.text(215, 310, "U16C..U16F unused - inputs tied to GND", 1.7)
+    for k, unit in enumerate((3, 4, 5, 6)):
+        g = pg.place("U16", HC04, 250, 320 + k * 14, unit=unit, value="74HC04",
+                     footprint=FP["dip14"], hide_value=True)
+        ip = [p for p in g.sym.pins
+              if g.sym.unit_of_pin[p] == unit and g.sym.pins[p][4] == "input"][0]
+        op = [p for p in g.sym.pins
+              if g.sym.unit_of_pin[p] == unit and g.sym.pins[p][4] == "output"][0]
+        x, y = g.pin(ip); pg.wire(x, y, x - 8, y); pg.gnd(x - 8, y)
+        pg.noconn(*g.pin(op))
+    pwr_unit_dec(pg, "U14", HC04, 500, 130, 7, "74HC04", "C42")
+    pwr_unit_dec(pg, "U16", HC04, 550, 130, 7, "74HC04", "C43")
     pg.text(25, 405, "Sheet 5/5", 1.6)
     return pg
 
@@ -819,7 +845,7 @@ def main():
                 raise SystemExit("duplicate %s unit %d" % k)
             seen.add(k)
     # project symbol library so the TD4:* lib_ids resolve
-    tdsyms = [HC161, HC153, HC283, HC540, HC138, HC00, HC10, HC32, HC74, HC14]
+    tdsyms = [HC161, HC153, HC283, HC138, HC00, HC04, HC32, HC74, HC14]
     L = ['(kicad_symbol_lib', '\t(version 20251024)',
          '\t(generator "kicad_symbol_editor")', '\t(generator_version "10.0")']
     for s in tdsyms:

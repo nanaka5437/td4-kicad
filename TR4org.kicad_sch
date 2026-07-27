@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 5ba11518-470d-4276-a015-65ead6e93476)
+	(uuid 8ae3494c-1596-4f2d-963c-b6d6b3b384f5)
 	(paper "A4")
 	(title_block
 		(title "TD4 4-bit CPU - original circuit")
@@ -14,37 +14,37 @@
 	(text "TD4  -  4 bit CPU   (original circuit)"
 		(exclude_from_sim no) (at 20 26 0)
 		(effects (font (size 3.4 3.4)) (justify left bottom))
-		(uuid 3a0c14c4-ad32-4073-ae98-700325fd9845)
+		(uuid 38f42703-3452-4123-84d7-3b6a58ee5224)
 	)
 	(text "Traced from 4bitCPU_TD4x.gif   -   xyama.sakura.ne.jp/hp/4bitCPU_TD4.html"
 		(exclude_from_sim no) (at 20 34 0)
 		(effects (font (size 1.9 1.9)) (justify left bottom))
-		(uuid 635af962-9a47-4cde-9cdb-3cfd004fd6b5)
+		(uuid 15adfcbc-5026-4feb-83c6-27fb662d26de)
 	)
 	(text "15 ICs, 16 x 8 diode-matrix ROM with jumper programming, 4 bit data path"
 		(exclude_from_sim no) (at 20 39 0)
 		(effects (font (size 1.9 1.9)) (justify left bottom))
-		(uuid e2d14332-cfe3-45bc-a799-d10d10409499)
+		(uuid 8a179b29-e11a-44be-9cc2-8c6917cdcc7f)
 	)
 	(text "opcode = D7..D4, immediate = D3..D0.   D7/D6 select which register is loaded."
 		(exclude_from_sim no) (at 20 225 0)
 		(effects (font (size 1.9 1.9)) (justify left bottom))
-		(uuid 140dee22-d1db-4ac4-a621-db03eb8d1cc7)
+		(uuid aa31c988-53ca-40bd-b402-f69545151c4a)
 	)
 	(text "Selector code:  bit1 = D5,  bit0 = D7 + D4;   0 = reg A, 1 = reg B, 2 = input port, 3 = zero."
 		(exclude_from_sim no) (at 20 231 0)
 		(effects (font (size 1.9 1.9)) (justify left bottom))
-		(uuid fff30377-07c8-43cc-931d-b4cc81a27f7f)
+		(uuid 95476131-2b69-4bad-b5cc-c5fd1ba4b309)
 	)
 	(text "ADD A,Im / MOV A,B / IN A / MOV A,Im / MOV B,A / ADD B,Im / IN B / MOV B,Im /"
 		(exclude_from_sim no) (at 20 239 0)
 		(effects (font (size 1.9 1.9)) (justify left bottom))
-		(uuid c0bff5ea-6ee2-4a2a-8d85-497e89138a64)
+		(uuid eb7804b4-cfc3-4999-96a0-1f3bbbd54ef2)
 	)
 	(text "OUT B / OUT Im / JNC Im / JMP Im"
 		(exclude_from_sim no) (at 20 245 0)
 		(effects (font (size 1.9 1.9)) (justify left bottom))
-		(uuid 8e46c43b-1c6f-413f-bd10-9c78aae15594)
+		(uuid 718a1fba-fb46-445a-82c9-cec965f58a88)
 	)
 	(sheet
 		(at 25 55)
@@ -52,7 +52,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 0 0 0 0.0000))
-		(uuid 8fc0477d-82fa-4783-b68d-df5ce4b1c4aa)
+		(uuid 98c05de6-87ac-4358-b7d0-075e01d75fd2)
 		(property "Sheetname" "Power supply / clock generator / reset"
 			(at 25 54 0)
 			(effects (font (size 1.6 1.6)) (justify left bottom))
@@ -63,7 +63,7 @@
 		)
 		(instances
 			(project "TR4org"
-				(path "/5ba11518-470d-4276-a015-65ead6e93476" (page "2"))
+				(path "/8ae3494c-1596-4f2d-963c-b6d6b3b384f5" (page "2"))
 			)
 		)
 	)
@@ -73,7 +73,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 0 0 0 0.0000))
-		(uuid 646f9ce3-3a8f-40a2-a003-f54b0a5a1eac)
+		(uuid fa3cc5eb-3e12-4add-9e91-5cbbfd7fb244)
 		(property "Sheetname" "Registers A / B / OUT and the program counter"
 			(at 25 86 0)
 			(effects (font (size 1.6 1.6)) (justify left bottom))
@@ -84,7 +84,7 @@
 		)
 		(instances
 			(project "TR4org"
-				(path "/5ba11518-470d-4276-a015-65ead6e93476" (page "3"))
+				(path "/8ae3494c-1596-4f2d-963c-b6d6b3b384f5" (page "3"))
 			)
 		)
 	)
@@ -94,7 +94,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 0 0 0 0.0000))
-		(uuid 9d090dde-25e7-414a-b604-5931d54efa52)
+		(uuid 65db5fdb-2f34-4b3c-80e4-b45247ba778f)
 		(property "Sheetname" "ALU - 4-to-1 selector, adder, carry flag and input port"
 			(at 25 118 0)
 			(effects (font (size 1.6 1.6)) (justify left bottom))
@@ -105,7 +105,7 @@
 		)
 		(instances
 			(project "TR4org"
-				(path "/5ba11518-470d-4276-a015-65ead6e93476" (page "4"))
+				(path "/8ae3494c-1596-4f2d-963c-b6d6b3b384f5" (page "4"))
 			)
 		)
 	)
@@ -115,7 +115,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 0 0 0 0.0000))
-		(uuid bd0bb47a-ee76-473b-8ac0-e5f76ee8ee7c)
+		(uuid f230709b-c6bb-4846-9491-3cc1a429203e)
 		(property "Sheetname" "Instruction decoder, selector code and buzzer"
 			(at 25 150 0)
 			(effects (font (size 1.6 1.6)) (justify left bottom))
@@ -126,7 +126,7 @@
 		)
 		(instances
 			(project "TR4org"
-				(path "/5ba11518-470d-4276-a015-65ead6e93476" (page "5"))
+				(path "/8ae3494c-1596-4f2d-963c-b6d6b3b384f5" (page "5"))
 			)
 		)
 	)
@@ -136,7 +136,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 0 0 0 0.0000))
-		(uuid 910d1282-ff9f-4bd5-b42e-e4c34b10a98b)
+		(uuid 828ebc44-dae4-4c6d-8b5f-3d5f3acdcf84)
 		(property "Sheetname" "ROM - 16 x 8 diode matrix, jumper programmed"
 			(at 25 182 0)
 			(effects (font (size 1.6 1.6)) (justify left bottom))
@@ -147,7 +147,7 @@
 		)
 		(instances
 			(project "TR4org"
-				(path "/5ba11518-470d-4276-a015-65ead6e93476" (page "6"))
+				(path "/8ae3494c-1596-4f2d-963c-b6d6b3b384f5" (page "6"))
 			)
 		)
 	)

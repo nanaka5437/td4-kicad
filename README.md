@@ -4,7 +4,10 @@ A KiCad 10 hierarchical schematic of the **TD4**, the 4-bit CPU from the book
 *CPUの創りかた* (“How to Build a CPU”), transcribed from the published drawing by
 M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4bitCPU_TD4.html).
 
-- 15 ICs, a 16 word × 8 bit diode-matrix ROM programmed with jumpers, 4-bit data path
+- 16 ICs, a 16 word × 8 bit diode-matrix ROM programmed with jumpers, 4-bit data path
+- The 74HC10 and 74HC540 of the original are replaced by more readily available
+  parts, following [cuboktahedron's note](https://note.com/cuboktahedron/n/n673aa0075633):
+  a 74HC00 (plus one spare NAND as the inverter) and two 74HC04s
 - Traced pixel by pixel from `4bitCPU_TD4x.gif` — wires, junction dots, IC outlines and pin numbers
 - All **96 signal nets** were written down from the original drawing and checked against
   the netlist produced by `kicad-cli`; they match exactly
@@ -18,8 +21,8 @@ M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4b
 | 2 | `td4_1_clock.kicad_sch` | Power supply, clock generator (1 Hz / 10 Hz / single step), reset |
 | 3 | `td4_2_registers.kicad_sch` | Registers A / B, output port, program counter (4 × 74HC161) |
 | 4 | `td4_3_alu.kicad_sch` | 4:1 selector (2 × 74HC153), adder (74HC283), carry flag (74HC74), input port |
-| 5 | `td4_4_decoder.kicad_sch` | Instruction decoder (74HC00 / 10 / 32), selector code, buzzer |
-| 6 | `td4_5_rom.kicad_sch` | 16 × 8 diode-matrix ROM, 2 × 74HC138, 74HC540, expansion connector |
+| 5 | `td4_4_decoder.kicad_sch` | Instruction decoder (74HC00 × 2 / 74HC32), selector code, buzzer |
+| 6 | `td4_5_rom.kicad_sch` | 16 × 8 diode-matrix ROM, 2 × 74HC138, 2 × 74HC04 bus buffer, expansion connector |
 
 ## Layout
 
@@ -90,11 +93,16 @@ kicad-cli sch export pdf -o docs/TD4_schematic.pdf TR4org.kicad_sch
 - ERC reports one “multiple net names” warning for `D5` / `SEL_B`. This is
   intentional: in the original drawing the ROM's `D5` line drives the selector's
   B input directly, so the same net legitimately carries both names.
-- Unconnected pins are exactly the ten the original leaves open: `TC` on the four
-  74HC161s, the three unused outputs of the 74HC74, the two unused NAND outputs,
-  and `A4` on the expansion connector.
-- MPNs are filled in for the LEDs only. Add part numbers for the rest before
-  laying out a board.
+- Unconnected pins: `TC` on the four 74HC161s, the three unused outputs of the
+  74HC74, `A4` on the expansion connector, and the outputs of the gates left
+  spare by the part substitution (one 74HC00 NAND and four 74HC04 inverters).
+  All spare inputs are tied to GND.
+- Passives are SMD: 0603 resistors and ceramics, 0805 for the 10 µF parts,
+  SOD-323 for the 128 ROM diodes, 0603 chip LEDs. C5, the clock timing
+  capacitor, deliberately stays a PET film box — an MLCC there loses 20-40 %
+  of its value to DC bias and temperature and would pull the clock frequency.
+- MPN and LCSC fields are filled in for the LEDs, ROM diodes and capacitors.
+  The resistors and the DIP logic are still generic.
 - `TR4org.kicad_pcb` is an empty placeholder.
 
 ## Credits and origin
