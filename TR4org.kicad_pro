@@ -699,23 +699,23 @@
       "TR4org"
     ],
     [
-      "80042916-a5e9-442f-bc92-3beadbfc517e",
+      "ca54043b-1c7e-4efc-8302-f04486350c2a",
       "Power supply / clock generator / reset"
     ],
     [
-      "b26409c2-baaf-4310-afcc-009d6940694c",
+      "0f06b229-f191-4dec-8117-0d69aab0a87c",
       "Registers A / B / OUT and the program counter"
     ],
     [
-      "dcc07ec7-e7f9-4fe1-a634-c1c46af505ae",
+      "06187e73-eff3-41ed-b1eb-9a4f095c65a7",
       "ALU - 4-to-1 selector, adder, carry flag and input port"
     ],
     [
-      "b3fa5806-db84-4329-b2ef-b61ff8fd0f4a",
+      "4188f247-7885-4107-85a4-42ddeda576ca",
       "Instruction decoder, selector code and buzzer"
     ],
     [
-      "58228111-2d9a-4006-a480-a6bb9a0086b2",
+      "d1fc4d5a-2212-4ef8-9591-db0fad61d0b8",
       "ROM - 16 x 8 diode matrix, jumper programmed"
     ]
   ],
