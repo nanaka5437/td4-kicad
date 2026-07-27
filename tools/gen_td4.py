@@ -49,11 +49,14 @@ FP = {
     "dip14": "Package_DIP:DIP-14_W7.62mm",
     "dip16": "Package_DIP:DIP-16_W7.62mm",
     "dip20": "Package_DIP:DIP-20_W7.62mm",
-    "r": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-    "c": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
-    "cp": "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm",
-    "led": "LED_THT:LED_D3.0mm",
-    "d": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+    "r": "Resistor_SMD:R_0603_1608Metric",
+    "fuse": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+    "c": "Capacitor_SMD:C_0603_1608Metric",
+    "c0805": "Capacitor_SMD:C_0805_2012Metric",
+    "cfilm": "Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4",
+    "cp": "Capacitor_SMD:CP_Elec_6.3x5.4",
+    "led": "LED_SMD:LED_0603_1608Metric",
+    "d": "Diode_SMD:D_SOD-323",
     "hdr16": "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical",
     "hdr15": "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical",
     "sw_t": "Button_Switch_THT:SW_PUSH_6mm",
@@ -62,6 +65,20 @@ FP = {
     "jack": "Connector_BarrelJack:BarrelJack_Horizontal",
     "buz": "Buzzer_Beeper:Buzzer_12x9.5RM7.6",
 }
+
+# JLCPCB basic parts for the ceramics
+CAPPART = {
+    "100n": ("CC0603KRX7R9BB104", "C14663", "YAGEO"),
+    "1n":   ("CL10B102KB8NNNC", "C1588", "Samsung Electro-Mechanics"),
+    "10u":  ("CL21A106KAYNNNE", "C15850", "Samsung Electro-Mechanics"),
+    "100u": ("RVT100UF16V67RV0016", "C2887276", "Honor Elec"),
+}
+
+
+def capfields(key):
+    mpn, lcsc, mfr = CAPPART[key]
+    return {"MPN": mpn, "LCSC": lcsc, "Manufacturer": mfr}
+
 
 PWRN = [0]
 
@@ -110,7 +127,8 @@ def ic_pwr_dec(pg, inst, vpin, gpin, cref, up=7.62, right=7.62, cval="100n"):
     ny = vy - up
     pg.wire(vx, vy, vx, ny)
     pg.wire(vx, ny, vx, ny - 2.54); pg.v5(vx, ny - 2.54)
-    c = pg.place(cref, C, vx + right + 3.81, ny, 90, value=cval, footprint=FP["c"])
+    c = pg.place(cref, C, vx + right + 3.81, ny, 90, value=cval,
+                 footprint=FP["c"], fields=capfields("100n"))
     pg.wire(vx, ny, *c.pin(1))
     gx, gy = c.pin(2)
     pg.wire(gx, gy, gx + 3.81, gy); pg.gnd(gx + 3.81, gy)
@@ -134,21 +152,30 @@ def pwr_unit(pg, ref, s, x, y, unit, value):
 
 
 def decouple(pg, ref, x, y):
-    c = pg.place(ref, C, x, y, value="100n", footprint=FP["c"])
+    c = pg.place(ref, C, x, y, value="100n", footprint=FP["c"],
+                 fields=capfields("100n"))
     p1, p2 = c.pin(1), c.pin(2)
     pg.wire(p1[0], p1[1], p1[0], p1[1] - 2.54); pg.v5(p1[0], p1[1] - 2.54)
     pg.wire(p2[0], p2[1], p2[0], p2[1] + 2.54); pg.gnd(p2[0], p2[1] + 2.54)
     return c
 
 
-LEDPART = {"red": "OSDR3133A", "green": "OSNG3133A", "yellow": "OSYL3133A"}
+# 0603 chip LEDs, one family so the panel brightness stays consistent.
+# colour -> (MPN, LCSC code, manufacturer, typical Vf @ 20 mA)
+LEDPART = {
+    "red":    ("XL-1608SURC-06", "C965799", "XINGLIGHT", "2.3V"),
+    "green":  ("XL-1608UGC-04",  "C965804", "XINGLIGHT", "3.0V"),
+    "yellow": ("XL-1608UYC-06",  "C965802", "XINGLIGHT", "2.4V"),
+}
 
 
 def _led(pg, dref, x, y, dval, hide_val=False):
     colour = dval.split("(")[-1].rstrip(")").strip() if "(" in dval else "red"
+    mpn, lcsc, mfr, vf = LEDPART.get(colour, ("", "", "", ""))
     return pg.place(dref, LED, x, y, 90, value=colour.capitalize(),
                     footprint=FP["led"], hide_value=hide_val,
-                    fields={"MPN": LEDPART.get(colour, ""), "Function": dval.split(" (")[0]})
+                    fields={"MPN": mpn, "LCSC": lcsc, "Manufacturer": mfr,
+                            "Vf": vf, "Function": dval.split(" (")[0]})
 
 
 def led_pullup(pg, pg_x, y_top, y_bot, rref, dref, rval, dval):
@@ -177,7 +204,8 @@ def sheet_clock(um):
     T(20, 22, "POWER SUPPLY", 2.6)
     j = pg.place("J1", JACK, 45, 40, value="DC +5V", footprint=FP["jack"])
     sw1 = pg.place("SW1", SPST, 72.5, 37.46, value="POWER", footprint=FP["sw_tog"])
-    f1 = pg.place("F1", FUSE, 95, 37.46, 90, value="RLD60P050X 0.5A", footprint=FP["r"])
+    f1 = pg.place("F1", FUSE, 95, 37.46, 90, value="RLD60P050X 0.5A",
+                  footprint=FP["fuse"])
     pg.wire(*j.pin(1), *sw1.pin(1))
     pg.wire(*sw1.pin(2), *f1.pin(1))
     pg.wire(*f1.pin(2), 115, 37.46)
@@ -192,7 +220,9 @@ def sheet_clock(um):
 
     for i, (ref, val, s) in enumerate((("C1", "100u/16V", CP), ("C2", "100n", C))):
         x = 127.5 + i * 15
-        c = pg.place(ref, s, x, 45, value=val, footprint=FP["cp"] if i == 0 else FP["c"])
+        c = pg.place(ref, s, x, 45, value=val,
+                     footprint=FP["cp"] if i == 0 else FP["c"],
+                     fields=capfields("100u" if i == 0 else "100n"))
         pg.wire(x, 37.46, *c.pin(1))
         pg.wire(*c.pin(2), x, 55); pg.gnd(x, 55)
         if i:
@@ -212,7 +242,8 @@ def sheet_clock(um):
     pg.wire(*sw2.pin(1), 35, 135); pg.gnd(35, 135)
     r3 = pg.place("R3", R, 50, 110, 90, value="100k", footprint=FP["r"])
     pg.wire(35, 110, *r3.pin(1)); pg.junction(35, 110)
-    c3 = pg.place("C3", CP, 65, 122.5, value="10u/16V", footprint=FP["cp"])
+    c3 = pg.place("C3", C, 65, 122.5, value="10u/25V",
+                  footprint=FP["c0805"], fields=capfields("10u"))
     pg.wire(*r3.pin(2), 65, 110)
     pg.wire(65, 110, *c3.pin(1))
     pg.wire(*c3.pin(2), 65, 135); pg.gnd(65, 135)
@@ -237,7 +268,8 @@ def sheet_clock(um):
     pg.wire(*sw3.pin(1), 35, 215); pg.gnd(35, 215)
     r7 = pg.place("R7", R, 50, 190, 90, value="10k", footprint=FP["r"])
     pg.wire(35, 190, *r7.pin(1)); pg.junction(35, 190)
-    c4 = pg.place("C4", CP, 65, 202.5, value="10u/16V", footprint=FP["cp"])
+    c4 = pg.place("C4", C, 65, 202.5, value="10u/25V",
+                  footprint=FP["c0805"], fields=capfields("10u"))
     pg.wire(*r7.pin(2), 65, 190)
     pg.wire(65, 190, *c4.pin(1))
     pg.wire(*c4.pin(2), 65, 215); pg.gnd(65, 215)
@@ -271,7 +303,12 @@ def sheet_clock(um):
     pg.wire(78, 236, *r12.pin(1))
     pg.wire(*sw4.pin(2), NRC, 226); pg.wire(NRC, 226, NRC, 250)
     # 10u BP from the second inverter output back to the RC node
-    c5 = pg.place("C5", CP, 108, 204, 90, value="10u BP", footprint=FP["cp"])
+    # the oscillator timing cap stays a film type: MLCCs lose 20-40 % of their
+    # value to DC bias / temperature, which would pull the clock frequency
+    c5 = pg.place("C5", C, 108, 204, 90, value="10u film",
+                  footprint=FP["cfilm"],
+                  fields={"MPN": "MKS4C051005F00KSSD", "Manufacturer": "WIMA",
+                          "Description": "10uF 63V PET film, P=22.5mm"})
     pg.wire(NRC, 226, NRC, 204); pg.wire(NRC, 204, *c5.pin(1))
     pg.wire(*c5.pin(2), 130, 204); pg.wire(130, 204, 130, 250)
     pg.wire(*g5.pin(10), 130, 250)
@@ -548,7 +585,8 @@ def sheet_dec(um):
     pg.wire(*r100k.pin(2), jx, yrail)
     cx = o2[0] + 12
     pg.wire(r1m.pin(2)[0], yrail, cx, yrail)
-    cb = pg.place("C30", C, cx, 118, value="0.001u", footprint=FP["c"])
+    cb = pg.place("C30", C, cx, 118, value="1n", footprint=FP["c"],
+                  fields=capfields("1n"))
     pg.wire(*cb.pin(2), cx, yrail)
     pg.wire(o2[0], o2[1], cx, o2[1])
     pg.wire(cx, o2[1], *cb.pin(1))
@@ -601,7 +639,10 @@ def sheet_rom(um):
             pg.wire(po[0], po[1], po[0] - 14, po[1])
             pg.label(po[0] - 14, po[1], "DR%d" % (7 - b), 180)
             d = pg.place("D%d" % (100 + row * 8 + b), DIO, pe[0] + 8, pe[1], 180,
-                         value="1N4148", footprint=FP["d"], hide_value=True, hide_ref=True)
+                         value="1N4148WS", footprint=FP["d"],
+                         fields={"MPN": "1N4148WS", "LCSC": "C2128",
+                                 "Manufacturer": "Jiangsu Changjing Electronics"},
+                         hide_value=True, hide_ref=True)
             pg.wire(pe[0], pe[1], *d.pin(2))
             pg.wire(*d.pin(1), rail, pe[1])
             if b:
