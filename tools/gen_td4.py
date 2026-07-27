@@ -53,7 +53,7 @@ FP = {
     "fuse": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
     "c": "Capacitor_SMD:C_0603_1608Metric",
     "c0805": "Capacitor_SMD:C_0805_2012Metric",
-    "cfilm": "Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4",
+    "cfilm": "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
     "cp": "Capacitor_SMD:CP_Elec_6.3x5.4",
     "led": "LED_SMD:LED_0603_1608Metric",
     "d": "Diode_SMD:D_SOD-323",
@@ -283,7 +283,7 @@ def sheet_clock(um):
 
     # ------------------------------------------------- CR oscillator
     NRC = 50.0                                   # RC summing node
-    r10 = pg.place("R10", R, 63.5, 250, 90, value="100k", footprint=FP["r"])
+    r10 = pg.place("R10", R, 63.5, 250, 90, value="1M", footprint=FP["r"])
     g6 = pg.place("U15", HC14, 85, 250, unit=6, value="74HC14", footprint=FP["dip14"], hide_value=True)
     g5 = pg.place("U15", HC14, 115, 250, unit=5, value="74HC14", footprint=FP["dip14"], hide_value=True)
     pg.wire(NRC, 250, *r10.pin(1))
@@ -292,8 +292,8 @@ def sheet_clock(um):
     T(78, 240, "U15F", 1.6); T(108, 240, "U15E", 1.6)
     # timing resistor + range switch, tapped off the U15F output
     pg.wire(100, 250, 100, 216)
-    r11 = pg.place("R11", R, 85, 216, 90, value="3.3k *2", footprint=FP["r"])
-    r12 = pg.place("R12", R, 85, 236, 90, value="33k *1", footprint=FP["r"])
+    r11 = pg.place("R11", R, 85, 216, 90, value="33k *2", footprint=FP["r"])
+    r12 = pg.place("R12", R, 85, 236, 90, value="330k *1", footprint=FP["r"])
     pg.wire(*r11.pin(2), 100, 216)
     pg.wire(*r12.pin(2), 96, 236); pg.wire(96, 236, 96, 250)
     sw4 = pg.place("SW4", SPDT, 65, 226, value="1Hz / 10Hz", footprint=FP["sw_tog"])
@@ -305,17 +305,20 @@ def sheet_clock(um):
     # 10u BP from the second inverter output back to the RC node
     # the oscillator timing cap stays a film type: MLCCs lose 20-40 % of their
     # value to DC bias / temperature, which would pull the clock frequency
-    c5 = pg.place("C5", C, 108, 204, 90, value="10u film",
+    c5 = pg.place("C5", C, 108, 204, 90, value="1u film",
                   footprint=FP["cfilm"],
-                  fields={"MPN": "MKS4C051005F00KSSD", "Manufacturer": "WIMA",
-                          "Description": "10uF 63V PET film, P=22.5mm"})
+                  fields={"MPN": "B32529C0105J289", "LCSC": "C125386",
+                          "Manufacturer": "EPCOS / TDK",
+                          "Description": "1uF 63V PET film, P=5mm"})
     pg.wire(NRC, 226, NRC, 204); pg.wire(NRC, 204, *c5.pin(1))
     pg.wire(*c5.pin(2), 130, 204); pg.wire(130, 204, 130, 250)
     pg.wire(*g5.pin(10), 130, 250)
     r13 = pg.place("R13", R, 145, 250, 90, value="100", footprint=FP["r"])
     pg.wire(130, 250, *r13.pin(1))
-    T(40, 275, "*1 : 28.3k = 33k // 200k      *2 : 2.83k = 3.3k // 20k", 1.8)
-    T(40, 281, "The CR oscillator is the 74HC14 pair U15F / U15E.", 1.8)
+    T(40, 270, "*1 : 283k = 330k // 2M      *2 : 28.3k = 33k // 200k", 1.8)
+    T(40, 276, "CR oscillator: 74HC14 pair U15F / U15E.", 1.8)
+    T(40, 282, "C5 is 1uF film; R10 / R11 / R12 are 10x the original 10uF values, "
+               "so the RC product is unchanged.", 1.8)
 
     # ------------------------------------------------ AUTO / MANUAL
     sw5 = pg.place("SW5", SPDT, 190, 215, 180, value="AUTO / MANUAL", footprint=FP["sw_tog"])
