@@ -1,0 +1,31 @@
+# --- KiCad ------------------------------------------------------------
+# automatic backups
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+_autosave-*
+
+# per-user local project state (window layout, last opened sheet, ...)
+*.kicad_prl
+
+# lock files of a running KiCad session
+~*.lck
+*.lck
+
+# caches
+fp-info-cache
+
+# --- generated outputs -------------------------------------------------
+# netlists / BOM / fabrication data are reproducible from the schematic
+*.net
+*.xml
+/gerbers/
+/analysis/
+
+# --- tooling / OS ------------------------------------------------------
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

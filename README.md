@@ -1,0 +1,109 @@
+# TD4 — 4-bit CPU (original circuit) as a KiCad 10 project
+
+A KiCad 10 hierarchical schematic of the **TD4**, the 4-bit CPU from the book
+*CPUの創りかた* (“How to Build a CPU”), transcribed from the published drawing by
+M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4bitCPU_TD4.html).
+
+- 15 ICs, a 16 word × 8 bit diode-matrix ROM programmed with jumpers, 4-bit data path
+- Traced pixel by pixel from `4bitCPU_TD4x.gif` — wires, junction dots, IC outlines and pin numbers
+- All **96 signal nets** were written down from the original drawing and checked against
+  the netlist produced by `kicad-cli`; they match exactly
+- ERC: 0 errors
+
+## Sheets
+
+| Page | File | Contents |
+|---|---|---|
+| 1 | `TR4org.kicad_sch` | Root sheet (sub-sheet index, instruction-set notes) |
+| 2 | `td4_1_clock.kicad_sch` | Power supply, clock generator (1 Hz / 10 Hz / single step), reset |
+| 3 | `td4_2_registers.kicad_sch` | Registers A / B, output port, program counter (4 × 74HC161) |
+| 4 | `td4_3_alu.kicad_sch` | 4:1 selector (2 × 74HC153), adder (74HC283), carry flag (74HC74), input port |
+| 5 | `td4_4_decoder.kicad_sch` | Instruction decoder (74HC00 / 10 / 32), selector code, buzzer |
+| 6 | `td4_5_rom.kicad_sch` | 16 × 8 diode-matrix ROM, 2 × 74HC138, 74HC540, expansion connector |
+
+## Layout
+
+```
+.
+├── TR4org.kicad_pro          project file
+├── TR4org.kicad_sch          root sheet
+├── td4_1_clock.kicad_sch     … td4_5_rom.kicad_sch   sub-sheets
+├── TR4org.kicad_pcb          empty placeholder (no board layout yet)
+├── sym-lib-table             points at lib/TD4.kicad_sym
+├── lib/
+│   └── TD4.kicad_sym         74HC10/32/74/153/161/283/540 etc.
+│                             (renamed copies of the stock KiCad symbols)
+├── docs/
+│   └── TD4_schematic.pdf     all six pages as PDF
+└── tools/
+    ├── gen_td4.py            schematic generator
+    ├── kisch.py              minimal KiCad schematic writer
+    └── check_net.py          netlist check against the hand-traced expectation
+```
+
+## How the circuit works
+
+- Instruction = `D7..D4` (opcode) + `D3..D0` (immediate)
+- `D7` / `D6` select which register is loaded:
+  - `/LOAD A = D6 + D7`, `/LOAD B = /D6 + D7`
+  - `/LOAD OUT = /(D7 · /D6)`, `/LOAD PC = /(D7 · D6 · (/C + D4))`
+- ALU input selector code: `bit1 = D5`, `bit0 = D7 + D4`
+  - `0` = register A, `1` = register B, `2` = input port, `3` = zero
+- The adder's B input is the ROM immediate `D0..D3`
+- The ROM is a diode matrix. Selecting a row pulls every data line that has a
+  jumper fitted LOW; the 74HC540 re-inverts, so **a fitted jumper means “1”**
+- Instructions: `ADD A,Im` / `MOV A,B` / `IN A` / `MOV A,Im` / `MOV B,A` /
+  `ADD B,Im` / `IN B` / `MOV B,Im` / `OUT B` / `OUT Im` / `JNC Im` / `JMP Im`
+
+## Regenerating and checking the schematic
+
+The schematic is produced by `tools/gen_td4.py`. Hand edits in Eeschema are fine,
+but re-running the generator overwrites them.
+
+```bash
+python tools/gen_td4.py                       # writes into the repository root
+```
+
+The stock KiCad symbol libraries are located automatically. If they are somewhere
+unusual, point the generator at them:
+
+```bash
+KICAD_SYMBOL_DIR=/usr/share/kicad/symbols python tools/gen_td4.py
+```
+
+Netlist check and ERC:
+
+```bash
+kicad-cli sch export netlist --format kicadxml -o /tmp/n.xml TR4org.kicad_sch
+python tools/check_net.py /tmp/n.xml
+kicad-cli sch erc --severity-error --format report -o /tmp/erc.rpt TR4org.kicad_sch
+```
+
+PDF export:
+
+```bash
+kicad-cli sch export pdf -o docs/TD4_schematic.pdf TR4org.kicad_sch
+```
+
+## Known notes
+
+- ERC reports one “multiple net names” warning for `D5` / `SEL_B`. This is
+  intentional: in the original drawing the ROM's `D5` line drives the selector's
+  B input directly, so the same net legitimately carries both names.
+- Unconnected pins are exactly the ten the original leaves open: `TC` on the four
+  74HC161s, the three unused outputs of the 74HC74, the two unused NAND outputs,
+  and `A4` on the expansion connector.
+- MPNs are filled in for the LEDs only. Add part numbers for the rest before
+  laying out a board.
+- `TR4org.kicad_pcb` is an empty placeholder.
+
+## Credits and origin
+
+- Circuit: **M. Yamamoto**, “[CPUの創りかた TD4](https://xyama.sakura.ne.jp/hp/4bitCPU_TD4.html)” (2011.08)
+- Original design: the TD4 from the book ***CPUの創りかた*** by Iku Watanami
+  (渡波郁), Mynavi Publishing
+
+This repository contains only a KiCad transcription of that schematic. Neither the
+original drawing nor any content from the book is included. **Copyright in the
+circuit itself remains with its authors** — please check the original author's
+terms before redistributing.
