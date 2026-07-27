@@ -15385,7 +15385,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 487.68 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15397,7 +15397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 485.14 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15410,6 +15410,39 @@
 		)
 		(property "Datasheet" ""
 			(at 485.14 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 485.14 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 485.14 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 485.14 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15652,7 +15685,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -15663,7 +15696,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15676,6 +15709,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 260.35 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16130,7 +16196,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 331.47 0)
 			(hide yes)
 			(show_name no)
@@ -16141,7 +16207,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -16154,6 +16220,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 321.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 321.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16774,7 +16873,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -16785,7 +16884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -16798,6 +16897,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 280.67 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18848,7 +18980,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -18859,7 +18991,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -18872,6 +19004,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 311.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 311.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22152,7 +22317,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -22163,7 +22328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -22176,6 +22341,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 300.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 300.99 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23653,7 +23851,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 537.21 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -23665,7 +23863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 534.67 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -23678,6 +23876,39 @@
 		)
 		(property "Datasheet" ""
 			(at 534.67 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 534.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 534.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 534.67 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23844,7 +24075,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -23855,7 +24086,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -23868,6 +24099,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 270.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25238,7 +25502,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC138"
+		(property "Value" "SN74HC138DR"
 			(at 410.21 100.838 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25248,7 +25512,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 405.13 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -25261,6 +25525,39 @@
 		)
 		(property "Datasheet" ""
 			(at 405.13 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC138DR"
+			(at 405.13 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6818"
+			(at 405.13 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 405.13 87.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26840,7 +27137,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -26851,7 +27148,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -26864,6 +27161,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 290.83 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29469,7 +29799,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC138"
+		(property "Value" "SN74HC138DR"
 			(at 410.464 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29479,7 +29809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 405.13 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -29492,6 +29822,39 @@
 		)
 		(property "Datasheet" ""
 			(at 405.13 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC138DR"
+			(at 405.13 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6818"
+			(at 405.13 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 405.13 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31592,7 +31955,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 255.27 347.98 0)
 			(hide yes)
 			(show_name no)
@@ -31603,7 +31966,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 255.27 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -31616,6 +31979,39 @@
 		)
 		(property "Datasheet" ""
 			(at 255.27 337.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 255.27 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 255.27 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 255.27 337.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34002,7 +34398,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 255.27 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -34013,7 +34409,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 255.27 364.49 0)
 			(hide yes)
 			(show_name no)
@@ -34026,6 +34422,39 @@
 		)
 		(property "Datasheet" ""
 			(at 255.27 364.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 255.27 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 255.27 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 255.27 364.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35364,7 +35793,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 255.27 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -35375,7 +35804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 255.27 346.71 0)
 			(hide yes)
 			(show_name no)
@@ -35388,6 +35817,39 @@
 		)
 		(property "Datasheet" ""
 			(at 255.27 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 255.27 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 255.27 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 255.27 346.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38966,7 +39428,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 438.15 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -38977,7 +39439,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 438.15 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -38990,6 +39452,39 @@
 		)
 		(property "Datasheet" ""
 			(at 438.15 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 438.15 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 438.15 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 438.15 250.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39989,7 +40484,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "SN74HC04DR"
 			(at 255.27 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -40000,7 +40495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 255.27 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -40013,6 +40508,39 @@
 		)
 		(property "Datasheet" ""
 			(at 255.27 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74HC04DR"
+			(at 255.27 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6811"
+			(at 255.27 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 255.27 355.6 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

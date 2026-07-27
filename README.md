@@ -105,12 +105,17 @@ refuses to overwrite sheets that KiCad has saved unless you pass `--force`.
   74HC74, `A4` on the expansion connector, and the outputs of the gates left
   spare by the part substitution (one 74HC00 NAND and four 74HC04 inverters).
   All spare inputs are tied to GND.
+- The whole board is surface mount apart from the connectors, switches, the
+  DC jack, the fuse and C5: the logic is TI 74HC in SOIC-14 / SOIC-16 with
+  MPN and LCSC fields filled in.
 - Passives are SMD: 0603 resistors and ceramics, 0805 for the 10 µF parts,
   SOD-323 for the 128 ROM diodes, 0603 chip LEDs. C5, the clock timing
   capacitor, deliberately stays a PET film box — an MLCC there loses 20-40 %
   of its value to DC bias and temperature and would pull the clock frequency.
-- MPN and LCSC fields are filled in for the LEDs, ROM diodes and capacitors.
-  The resistors and the DIP logic are still generic.
+- MPN and LCSC fields are filled in for every IC, LED, ROM diode and
+  capacitor. Only the resistors are still generic.
+- Watch the stock on the two scarce parts before ordering: SN74HC153DR
+  (LCSC C484751) and CD74HC283M96 (C543032) are down to double digits.
 - `TR4org.kicad_pcb` is an empty placeholder.
 
 ## Credits and origin
