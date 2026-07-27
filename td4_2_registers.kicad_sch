@@ -1164,7 +1164,7 @@
 	)
 	(text "Every register loads the adder result S0..S3.  Only the PC counts (CEP/CET high); A, B and OUT hold (CEP/CET low).   Sheet 2/5"
 		(exclude_from_sim no)
-		(at 20.32 288.29 0)
+		(at 13.716 281.94 0)
 		(effects
 			(font
 				(size 1.7 1.7)
