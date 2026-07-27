@@ -34,14 +34,14 @@ M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4b
 ├── TR4org.kicad_pcb          empty placeholder (no board layout yet)
 ├── sym-lib-table             points at lib/TD4.kicad_sym
 ├── lib/
-│   └── TD4.kicad_sym         74HC10/32/74/153/161/283/540 etc.
+│   └── TD4.kicad_sym         74HC00/04/32/74/138/153/161/283
 │                             (renamed copies of the stock KiCad symbols)
 ├── docs/
 │   └── TD4_schematic.pdf     all six pages as PDF
 └── tools/
-    ├── gen_td4.py            schematic generator
-    ├── kisch.py              minimal KiCad schematic writer
-    └── check_net.py          netlist check against the hand-traced expectation
+    ├── check_net.py          netlist + ERC check - run this after editing
+    ├── gen_td4.py            the original generator, kept for reference only
+    └── kisch.py              minimal KiCad schematic writer used by it
 ```
 
 ## How the circuit works
@@ -58,35 +58,43 @@ M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4b
 - Instructions: `ADD A,Im` / `MOV A,B` / `IN A` / `MOV A,Im` / `MOV B,A` /
   `ADD B,Im` / `IN B` / `MOV B,Im` / `OUT B` / `OUT Im` / `JNC Im` / `JMP Im`
 
-## Regenerating and checking the schematic
+## Editing and checking the schematic
 
-The schematic is produced by `tools/gen_td4.py`. Hand edits in Eeschema are fine,
-but re-running the generator overwrites them.
+**The schematic is maintained in Eeschema.** Open `TR4org.kicad_pro`, edit the
+sheets, save. There is no generation step in the normal workflow.
 
-```bash
-python tools/gen_td4.py                       # writes into the repository root
-```
-
-The stock KiCad symbol libraries are located automatically. If they are somewhere
-unusual, point the generator at them:
+After an edit, one command tells you whether anything came loose:
 
 ```bash
-KICAD_SYMBOL_DIR=/usr/share/kicad/symbols python tools/gen_td4.py
+python tools/check_net.py
 ```
 
-Netlist check and ERC:
+It exports a netlist with `kicad-cli`, compares every net against the netlist
+traced from the original drawing, runs ERC, and exits non-zero if a net differs.
+Expected output:
 
-```bash
-kicad-cli sch export netlist --format kicadxml -o /tmp/n.xml TR4org.kicad_sch
-python tools/check_net.py /tmp/n.xml
-kicad-cli sch erc --severity-error --format report -o /tmp/erc.rpt TR4org.kicad_sch
+```
+---
+0 of 98 expected nets differ
+ERC: {'multiple_net_names': 1}
 ```
 
-PDF export:
+The one ERC warning is the intentional `D5` / `SEL_B` alias described below.
+`kicad-cli` is located automatically; set `KICAD_CLI` if it lives somewhere
+unusual. Pass a netlist path to check one you exported yourself.
+
+Refresh the PDF when the drawing changes:
 
 ```bash
 kicad-cli sch export pdf -o docs/TD4_schematic.pdf TR4org.kicad_sch
 ```
+
+### About `tools/gen_td4.py`
+
+That script drew the first version of these sheets from the traced netlist. It
+is kept as a record of how the drawing was derived, **not** as part of the
+workflow — running it would discard the layout work done in Eeschema, so it
+refuses to overwrite sheets that KiCad has saved unless you pass `--force`.
 
 ## Known notes
 

@@ -4,14 +4,42 @@
 
 Source: https://xyama.sakura.ne.jp/hp/4bitCPU_TD4.html  (M. Yamamoto, 2011.08)
 The netlist was traced from the published drawing 4bitCPU_TD4x.gif.
+
+HISTORICAL: this script drew the first version of the schematic. The sheets
+are now maintained in Eeschema, so running it would throw those edits away.
+It refuses to write over sheets that KiCad has saved unless you pass --force,
+and it is kept only as a record of how the drawing was derived.
+Use tools/check_net.py to verify the schematic after editing.
 """
 import os, sys, uuid, collections
 import kisch
 from kisch import Sheet, load_sym
 
-OUT = (sys.argv[1] if len(sys.argv) > 1
+FORCE = "--force" in sys.argv
+ARGS = [a for a in sys.argv[1:] if not a.startswith("-")]
+OUT = (ARGS[0] if ARGS
        else os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PROJ = "TR4org"
+
+
+def refuse_if_hand_edited():
+    """The sheets are maintained in KiCad now - never clobber them silently."""
+    if FORCE:
+        return
+    import glob
+    for f in sorted(glob.glob(os.path.join(OUT, "*.kicad_sch"))):
+        try:
+            head = open(f, encoding="utf-8").read(400)
+        except OSError:
+            continue
+        if '(generator "eeschema")' in head:
+            raise SystemExit(
+                "refusing to overwrite %s\n"
+                "  These sheets are maintained in Eeschema now; regenerating\n"
+                "  would discard the layout work done there.\n"
+                "  Edit the schematic in KiCad and run tools/check_net.py,\n"
+                "  or pass --force if you really mean to start over."
+                % os.path.basename(f))
 
 S74, DEV, SWL = "74xx.kicad_sym", "Device.kicad_sym", "Switch.kicad_sym"
 CON, CONG, PWRL = "Connector.kicad_sym", "Connector_Generic.kicad_sym", "power.kicad_sym"
@@ -848,6 +876,7 @@ def render_root(um, built):
 
 
 def main():
+    refuse_if_hand_edited()
     um = {k: str(uuid.uuid4()) for k in
           ("root", "clock", "regs", "alu", "dec", "rom",
            "s_clock", "s_regs", "s_alu", "s_dec", "s_rom")}

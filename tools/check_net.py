@@ -1,9 +1,60 @@
 #!/usr/bin/env python
-"""Compare the generated KiCad netlist against the netlist traced from the
-original TD4 drawing."""
-import re, sys, collections
+"""Check the schematic against the netlist traced from the original TD4 drawing.
 
-XML = sys.argv[1] if len(sys.argv) > 1 else "build/n.xml"
+Run it after editing the sheets in Eeschema:
+
+    python tools/check_net.py            # exports a netlist itself, then checks
+    python tools/check_net.py some.xml   # check an already exported netlist
+
+It also runs ERC and reports the counts, so one command tells you whether an
+edit changed any connection.
+"""
+import os, re, sys, glob, subprocess, tempfile, collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCH = os.path.join(ROOT, "TR4org.kicad_sch")
+
+
+def find_kicad_cli():
+    env = os.environ.get("KICAD_CLI")
+    if env and os.path.exists(env):
+        return env
+    for c in ("C:/Program Files/KiCad/10.0/bin/kicad-cli.exe",
+              "C:/Program Files/KiCad/9.0/bin/kicad-cli.exe",
+              "/usr/bin/kicad-cli", "/usr/local/bin/kicad-cli",
+              "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli"):
+        if os.path.exists(c):
+            return c
+    from shutil import which
+    return which("kicad-cli")
+
+
+def export_and_erc():
+    """Export a netlist and run ERC; returns (xml_path, erc_counts)."""
+    cli = find_kicad_cli()
+    if not cli:
+        raise SystemExit("kicad-cli not found - set KICAD_CLI or pass a netlist")
+    tmp = tempfile.mkdtemp(prefix="td4check")
+    xml = os.path.join(tmp, "netlist.xml")
+    rpt = os.path.join(tmp, "erc.rpt")
+    subprocess.run([cli, "sch", "export", "netlist", "--format", "kicadxml",
+                    "-o", xml, SCH], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.run([cli, "sch", "erc", "--severity-error", "--severity-warning",
+                    "--format", "report", "-o", rpt, SCH],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    counts = collections.Counter()
+    if os.path.exists(rpt):
+        with open(rpt, encoding="utf-8", errors="replace") as f:
+            counts = collections.Counter(re.findall(r"\[([a-z_]+)\]", f.read()))
+    return xml, counts
+
+
+ERC = None
+if len(sys.argv) > 1:
+    XML = sys.argv[1]
+else:
+    XML, ERC = export_and_erc()
 
 E = {}
 E["CLK"] = "U1.2 U2.2 U3.2 U4.2 U8.3 SW5.2 U15.5"
@@ -121,7 +172,10 @@ for nm, expect in sorted(E.items()):
             print("    extra  : %s" % " ".join(sorted(extra)))
 print("---")
 print("%d of %d expected nets differ" % (bad, len(E)))
+if ERC is not None:
+    print("ERC: %s" % (dict(ERC) or "clean"))
 # sanity: nothing else huge
 for nm, nd in nets.items():
     if len(nd) > 60 and nm not in ("GND", "+5V"):
         print("SUSPICIOUS big net", nm, len(nd))
+sys.exit(1 if bad else 0)
