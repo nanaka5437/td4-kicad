@@ -22,7 +22,7 @@
 		)
 		(uuid "00bf26db-48ec-4953-ba79-e957689f524e")
 	)
-	(text "15 ICs, 16 x 8 diode-matrix ROM with jumper programming, 4 bit data path"
+	(text "15 ICs, external ROM board interface, 4 bit data path"
 		(exclude_from_sim no)
 		(at 20 39 0)
 		(effects

@@ -4,14 +4,12 @@ A KiCad 10 hierarchical schematic of the **TD4**, the 4-bit CPU from the book
 *CPUの創りかた* (“How to Build a CPU”), transcribed from the published drawing by
 M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4bitCPU_TD4.html).
 
-- 16 ICs, a 16 word × 8 bit diode-matrix ROM programmed with jumpers, 4-bit data path
+- 15 ICs, an external-ROM interface, and a 4-bit data path
 - The 74HC10 and 74HC540 of the original are replaced by more readily available
   parts, following [cuboktahedron's note](https://note.com/cuboktahedron/n/n673aa0075633):
   a 74HC00 (plus one spare NAND as the inverter) and two 74HC04s
 - Traced pixel by pixel from `4bitCPU_TD4x.gif` — wires, junction dots, IC outlines and pin numbers
-- All **96 signal nets** were written down from the original drawing and checked against
-  the netlist produced by `kicad-cli`; they match exactly
-- ERC: 0 errors
+- ERC: 0 errors and one intentional `D5` / `SEL_B` net-label warning
 
 ## Sheets
 
@@ -22,7 +20,6 @@ M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4b
 | 3 | `td4_2_registers.kicad_sch` | Registers A / B, output port, program counter (4 × 74HC161) |
 | 4 | `td4_3_alu.kicad_sch` | 4:1 selector (2 × 74HC153), adder (74HC283), carry flag (74HC74), input port |
 | 5 | `td4_4_decoder.kicad_sch` | Instruction decoder (74HC00 × 2 / 74HC32), selector code, buzzer |
-| 6 | `td4_5_rom.kicad_sch` | 16 × 8 diode-matrix ROM, 2 × 74HC138, 2 × 74HC04 bus buffer, expansion connector |
 
 ## Layout
 
@@ -30,14 +27,18 @@ M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4b
 .
 ├── TR4org.kicad_pro          project file
 ├── TR4org.kicad_sch          root sheet
-├── td4_1_clock.kicad_sch     … td4_5_rom.kicad_sch   sub-sheets
-├── TR4org.kicad_pcb          empty placeholder (no board layout yet)
+├── td4_1_clock.kicad_sch     … td4_4_decoder.kicad_sch  sub-sheets
+├── TR4org.kicad_pcb          PCB layout
 ├── sym-lib-table             points at lib/TD4.kicad_sym
 ├── lib/
 │   └── TD4.kicad_sym         74HC00/04/32/74/138/153/161/283
 │                             (renamed copies of the stock KiCad symbols)
 ├── docs/
-│   └── TD4_schematic.pdf     all six pages as PDF
+│   └── TD4_schematic.pdf     all five sheets as PDF
+├── manufacturing/
+│   └── jlcpcb/
+│       ├── gerber/            Gerber and drill files for fabrication
+│       └── production_files/  JLCPCB BOM, CPL, and Gerber archive
 └── tools/
     ├── check_net.py          netlist + ERC check - run this after editing
     ├── gen_td4.py            the original generator, kept for reference only
@@ -63,31 +64,34 @@ M. Yamamoto: [xyama.sakura.ne.jp / 4bitCPU_TD4](https://xyama.sakura.ne.jp/hp/4b
 **The schematic is maintained in Eeschema.** Open `TR4org.kicad_pro`, edit the
 sheets, save. There is no generation step in the normal workflow.
 
-After an edit, one command tells you whether anything came loose:
+After an edit, run ERC:
 
 ```bash
-python tools/check_net.py
+kicad-cli sch erc -o erc.rpt TR4org.kicad_sch
 ```
 
-It exports a netlist with `kicad-cli`, compares every net against the netlist
-traced from the original drawing, runs ERC, and exits non-zero if a net differs.
-Expected output:
-
-```
----
-0 of 98 expected nets differ
-ERC: {'multiple_net_names': 1}
-```
-
-The one ERC warning is the intentional `D5` / `SEL_B` alias described below.
-`kicad-cli` is located automatically; set `KICAD_CLI` if it lives somewhere
-unusual. Pass a netlist path to check one you exported yourself.
+The `D5` / `SEL_B` label warning is intentional and described below.
+`tools/check_net.py` records the pre-external-ROM netlist and is retained for
+historical reference; it is not valid for the current design.
 
 Refresh the PDF when the drawing changes:
 
 ```bash
 kicad-cli sch export pdf -o docs/TD4_schematic.pdf TR4org.kicad_sch
 ```
+
+## Fabrication data
+
+The JLCPCB fabrication package is kept under `manufacturing/jlcpcb/`. Before
+placing an order, regenerate it from the current PCB after running ERC and DRC,
+then review the BOM, CPL, and Gerber archive. The tool-local
+`manufacturing/jlcpcb/project.db` is intentionally excluded from Git.
+
+## External ROM board
+
+`J2` is the 1 × 15, 2.54 mm external-ROM interface. It mates with the
+corresponding `EX CONN (ROM)` socket on the standalone
+[TR4org-ROM](https://github.com/nanamitm/TR4org-ROM) board.
 
 ### About `tools/gen_td4.py`
 
@@ -116,7 +120,8 @@ refuses to overwrite sheets that KiCad has saved unless you pass `--force`.
   capacitor. Only the resistors are still generic.
 - Watch the stock on the two scarce parts before ordering: SN74HC153DR
   (LCSC C484751) and CD74HC283M96 (C543032) are down to double digits.
-- `TR4org.kicad_pcb` is an empty placeholder.
+- The current PCB layout and JLCPCB fabrication package are included in this
+  repository.
 
 ## Credits and origin
 
