@@ -91,7 +91,7 @@ then review the BOM, CPL, and Gerber archive. The tool-local
 
 `J2` is the 1 × 15, 2.54 mm external-ROM interface. It mates with the
 corresponding `EX CONN (ROM)` socket on the standalone
-[TR4org-ROM](https://github.com/nanamitm/TR4org-ROM) board.
+[TR4org-ROM](https://github.com/nanaka5437/TR4org-ROM) board.
 
 ### About `tools/gen_td4.py`
 
